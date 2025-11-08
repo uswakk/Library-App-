@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Library</title>
+</head>
+<body>
+    <!--display books here-->
+    <button onclick="displayForm()">Add Books</button>
+    <div class="books">
+          <table id="booksTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Author</th>
+                <th>Publish Year</th>
+                <th>Read Status</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Table rows will be inserted here by JavaScript -->
+        </tbody>
+    </table>
+    </div>
+    <form action="" id="form">
+        <input type="text" placeholder="Harry Potter and the Sorcerer Stone" id="bookname" required>
+        <input type="text" placeholder="J.K Rowling" id = "bookauthor" required>
+        <input type="date" id="publishdate" required>
+        <button type="submit" onclick="addBookFromForm(event)">Submit</button>
+    </form>
+</body>
+    <script src="library.js"></script>
+</html>
